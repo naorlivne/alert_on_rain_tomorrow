@@ -1,0 +1,9 @@
+[run]
+branch = True
+source =
+    alert_on_rain
+    alert_on_rain_tomorrow
+
+[report]
+show_missing = True
+fail_under = 100
